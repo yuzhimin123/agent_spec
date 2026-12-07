@@ -15,3 +15,5 @@ Superpowers 管“执行与纪律” how to build
   - 先设计-》测试》 在审查 工程规范 TDD
 对比
 https://aicodingpatterns.com/en/patterns/superpowers-vs-openspec-spec-kit/
+
+
